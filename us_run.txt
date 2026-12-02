@@ -3,7 +3,7 @@ US GIP Quad Map | real data | CPI through 2026-10, GDP through 2026Q3
   CPI blocks : shelter b=0.38 a=2.20   supercore b=0.68   market rents 2.9% YoY
   growth     : nowcast 0.59% QoQ (k=1 months in), then pace mode 'potential' = 0.50% QoQ (2.0% annualized); trailing median was 0.78% = 3.2%
   energy     : WTI $102 at the last CPI month, 1 later month(s) of pump prices observed (incl. the month in progress); pump slope 0.95
-  rates      : fed funds 3.88% (2026-11), -0.02pp over 4q, -0.77pp over 8q; drag sensitivity -0.096pp/q per 1pp (raw fit -0.096, n=261, 1960Q1..2026Q3); path market-implied steps supplied
+  rates      : fed funds 3.88% (2026-11), -0.01pp over 4q, -0.77pp over 8q; drag sensitivity -0.096pp/q per 1pp (raw fit -0.096, n=261, 1960Q1..2026Q3); path market-implied steps supplied
 
 === The consumer (published data, vs its own trailing decade) ===
   real consumer spending : +2.50% YoY (2026-10); last quarter +4.2% ann. vs trailing median +3.4%; 10y percentile 54%
@@ -15,7 +15,7 @@ US GIP Quad Map | real data | CPI through 2026-10, GDP through 2026Q3
   consumer sentiment     : 48.0 (2026-10); 10y percentile 0% depressed (bottom decile: next-quarter GDP QoQ HIGHER 63% historically)
   household net worth    : $195.9T (2026Q2), +12.8T on the quarter, +11.8% YoY; 10y percentile 87% ELEVATED (top quintile: growth YoY decelerating 3-4q later 61-68% historically)
   30y mortgage rate      : 7.20% (2026-11), +1.03pp over 4q; 10y percentile of the change 85% rising (top quintile: weak signal, 57%)
-  fed funds              : 3.88% (2026-11), -0.02pp over 4q
+  fed funds              : 3.88% (2026-11), -0.01pp over 4q
   real disposable income : +1.61% YoY (2026-10); 10y percentile 23%
   saving rate            : 4.1% (2026-10); 10y percentile 13%
 
@@ -57,12 +57,12 @@ US GIP Quad Map | real data | CPI through 2026-10, GDP through 2026Q3
 2026Q1        2.64           2.70      0.59        -0.03     1    Goldilocks            True      False
 2026Q2        2.19           3.80     -0.45         1.10     3   Stagflation           False      False
 2026Q3        2.29           3.46      0.10        -0.35     1    Goldilocks            True      False
-2026Q4        2.84           3.81      0.55         0.36     2     Reflation           False       True
-2027Q1        2.78           3.41     -0.06        -0.40     4  Disinflation            True       True
-2027Q2        2.71           2.46     -0.07        -0.95     4  Disinflation            True       True
-2027Q3        2.08           2.59     -0.63         0.13     3   Stagflation           False       True
-2027Q4        1.89           2.18     -0.18        -0.41     4  Disinflation           False       True
-2028Q1        1.74           2.25     -0.15         0.08     3   Stagflation            True       True
+2026Q4        2.84           3.77      0.55         0.31     2     Reflation           False       True
+2027Q1        2.78           3.35     -0.06        -0.42     4  Disinflation            True       True
+2027Q2        2.71           2.40     -0.07        -0.95     4  Disinflation            True       True
+2027Q3        2.08           2.53     -0.63         0.13     3   Stagflation           False       True
+2027Q4        1.89           2.16     -0.18        -0.37     4  Disinflation           False       True
+2028Q1        1.74           2.25     -0.15         0.10     3   Stagflation            True       True
 
 === Quad flips (the tradeable events) ===
         quad         label  projected
@@ -77,20 +77,20 @@ US GIP Quad Map | real data | CPI through 2026-10, GDP through 2026Q3
 
 === Direction calls (accelerating / decelerating) ===
 quarter              growth YoY             growth QoQ          inflation YoY          inflation QoQ
-2026Q4     up  0.55pp    strong down  0.29pp      call   up  0.36pp    strong   up  0.54pp    strong
-2027Q1   down  0.06pp      weak   up  0.27pp      lean down  0.40pp    strong down  0.48pp    strong
-2027Q2   down  0.07pp      weak                no call down  0.95pp    strong   up  0.06pp      weak
+2026Q4     up  0.55pp    strong down  0.29pp      call   up  0.31pp    strong   up  0.50pp    strong
+2027Q1   down  0.06pp      weak   up  0.27pp      lean down  0.42pp    strong down  0.46pp    strong
+2027Q2   down  0.07pp      weak                no call down  0.95pp    strong   up  0.08pp      weak
   growth QoQ votes for 2026Q4: GDP reversal -0.38pp, real-PCE reversal -0.20pp -> AGREE: call (73% backtested)
   backtested hit rates by call and conviction: results_us/us_direction_conviction.csv
 
 === Next 6 CPI prints (bottom-up decomposition, MoM %) ===
          mom_pct  contrib_gasoline  contrib_shelter  contrib_core_goods  contrib_supercore  yoy_pct
-2026-11   -0.015            -0.205            0.084               0.007              0.049    3.803
-2026-12    0.187             0.000            0.084               0.005              0.049    3.688
-2027-01    0.185             0.000            0.083               0.004              0.049    3.702
-2027-02    0.186             0.000            0.083               0.004              0.049    3.618
-2027-03    0.183             0.000            0.083               0.002              0.049    2.917
-2027-04    0.182             0.000            0.084              -0.000              0.049    2.449
+2026-11   -0.075            -0.264            0.084               0.007              0.049    3.741
+2026-12    0.187             0.000            0.084               0.005              0.049    3.626
+2027-01    0.185             0.000            0.083               0.004              0.049    3.641
+2027-02    0.186             0.000            0.083               0.004              0.049    3.557
+2027-03    0.183             0.000            0.083               0.002              0.049    2.856
+2027-04    0.182             0.000            0.084              -0.000              0.049    2.388
 
 Deadband for low_conviction: +/-0.1pp. Measured accuracy of these calls is in the README.
 Note: the growth path past the nowcast quarter is the pace above plus the rate
