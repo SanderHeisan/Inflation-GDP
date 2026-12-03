@@ -1,7 +1,7 @@
 {
  "meta": {
-  "asof": "02 Dec 2026",
-  "asof_iso": "2026-12-02",
+  "asof": "03 Dec 2026",
+  "asof_iso": "2026-12-03",
   "cpi_through": "Oct 2026",
   "gdp_through": "Q3 2026",
   "next_cpi_month": "Nov 2026",
@@ -14,7 +14,7 @@
   "mg_last": "2026-10",
   "hedgeye_monthly_asof": "mid-Sep 2026",
   "wti_last_cpi": 102.06636363636363,
-  "wti_now": 90.43294117647058,
+  "wti_now": 86.72,
   "pump_now": 3.8199999999999994,
   "pump_mom": -11.358626290753005,
   "rent_yoy": 2.90961254025881,
@@ -1361,7 +1361,7 @@
    "label": "Nov 2026",
    "realized": false,
    "partial": false,
-   "wti": 90.43294117647058,
+   "wti": 89.3795,
    "pump": 3.8199999999999994,
    "gas_cpi_mom": null,
    "push": -0.263900087382687
@@ -1370,7 +1370,7 @@
    "label": "Dec 2026",
    "realized": false,
    "partial": true,
-   "wti": null,
+   "wti": 86.72,
    "pump": null,
    "gas_cpi_mom": null,
    "push": 0.0
@@ -1462,9 +1462,9 @@
    "rising": true
   },
   "fed_funds": {
-   "latest_month": "2026-11",
-   "level_pct": 3.8803333333333327,
-   "chg_4q_pp": -0.014847670250897504,
+   "latest_month": "2026-12",
+   "level_pct": 3.89,
+   "chg_4q_pp": -0.011569892473119125,
    "pctl_10y": 0.358974358974359
   },
   "sentiment": {
@@ -1486,10 +1486,10 @@
   }
  },
  "rate": {
-  "level": 3.8803333333333327,
-  "month": "2026-11",
-  "chg_8q": -0.767664874551973,
-  "chg_4q": -0.014847670250897504,
+  "level": 3.89,
+  "month": "2026-12",
+  "chg_8q": -0.7643870967741946,
+  "chg_4q": -0.011569892473119125,
   "beta": -0.09573208443583037,
   "beta_ann_per_pp": -0.38237881067962887,
   "fit": {
