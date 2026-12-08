@@ -11,7 +11,7 @@ US GIP Quad Map | real data | CPI through 2026-10, GDP through 2026Q3
     nondurable goods        : +2.4% YoY, +4.6% 3m ann. (2026-10); 10y percentile 46%
     services                : +2.3% YoY, +1.8% 3m ann. (2026-10); 10y percentile 41%
     real retail sales       : +2.4% YoY, +4.4% 3m ann. (2026-10); 10y percentile 72%
-    consumer credit outstanding: +3.0% YoY, +4.2% 3m ann. (2026-09); 10y percentile 36%
+    consumer credit outstanding: +2.8% YoY, +3.1% 3m ann. (2026-10); 10y percentile 38%
   consumer sentiment     : 48.0 (2026-10); 10y percentile 0% depressed (bottom decile: next-quarter GDP QoQ HIGHER 63% historically)
   household net worth    : $195.9T (2026Q2), +12.8T on the quarter, +11.8% YoY; 10y percentile 87% ELEVATED (top quintile: growth YoY decelerating 3-4q later 61-68% historically)
   30y mortgage rate      : 7.21% (2026-12), +1.02pp over 4q; 10y percentile of the change 85% rising (top quintile: weak signal, 57%)
@@ -27,10 +27,10 @@ US GIP Quad Map | real data | CPI through 2026-10, GDP through 2026Q3
   2026-08  actual    MoM +0.47%  YoY 2.10% (+0.41pp up)
   2026-09  actual    MoM +0.15%  YoY 2.16% (+0.06pp up)
   2026-10  actual    MoM -0.06%  YoY 2.05% (-0.11pp down)
-  2026-11  forecast  MoM +0.22%  YoY 2.12% (+0.07pp up)  [0/5 components in]
-  2026-12  forecast  MoM +0.22%  YoY 2.38% (+0.26pp up)  [0/5 components in]
-  2027-01  forecast  MoM +0.22%  YoY 2.72% (+0.34pp up)  [0/5 components in]
-  call for 2026-11: up   0.07pp lean (0.05-0.15pp)   -> right 71% of the time (forecast)
+  2026-11  nowcast   MoM +0.21%  YoY 2.11% (+0.06pp up)  [1/5 components in]
+  2026-12  forecast  MoM +0.22%  YoY 2.37% (+0.26pp up)  [0/5 components in]
+  2027-01  forecast  MoM +0.22%  YoY 2.70% (+0.34pp up)  [0/5 components in]
+  call for 2026-11: up   0.06pp lean (0.05-0.15pp)   -> right 71% of the time (nowcast)
   call for 2026-12: up   0.26pp call (0.15-0.30pp)   -> right 93% of the time (forecast)
   call for 2027-01: up   0.34pp strong (>0.30pp)     -> right 100% of the time (forecast)
   Agrees with the QUARTER's GDP direction about 2 months in 3; the third is inventories, imports and government.
@@ -58,11 +58,11 @@ US GIP Quad Map | real data | CPI through 2026-10, GDP through 2026Q3
 2026Q2        2.19           3.80     -0.45         1.10     3   Stagflation           False      False
 2026Q3        2.29           3.46      0.10        -0.35     1    Goldilocks            True      False
 2026Q4        2.89           3.77      0.60         0.31     2     Reflation           False       True
-2027Q1        2.83           3.35     -0.06        -0.42     4  Disinflation            True       True
-2027Q2        2.76           2.40     -0.07        -0.95     4  Disinflation            True       True
-2027Q3        2.12           2.53     -0.63         0.13     3   Stagflation           False       True
-2027Q4        1.89           2.16     -0.23        -0.37     4  Disinflation           False       True
-2028Q1        1.74           2.26     -0.15         0.10     3   Stagflation            True       True
+2027Q1        2.83           3.34     -0.06        -0.43     4  Disinflation            True       True
+2027Q2        2.76           2.38     -0.07        -0.96     4  Disinflation            True       True
+2027Q3        2.12           2.50     -0.63         0.12     3   Stagflation           False       True
+2027Q4        1.89           2.12     -0.23        -0.38     4  Disinflation           False       True
+2028Q1        1.74           2.22     -0.15         0.09     3   Stagflation            True       True
 
 === Quad flips (the tradeable events) ===
         quad         label  projected
@@ -78,19 +78,19 @@ US GIP Quad Map | real data | CPI through 2026-10, GDP through 2026Q3
 === Direction calls (accelerating / decelerating) ===
 quarter              growth YoY             growth QoQ          inflation YoY          inflation QoQ
 2026Q4     up  0.60pp    strong down  0.29pp      call   up  0.31pp    strong   up  0.50pp    strong
-2027Q1   down  0.06pp      weak   up  0.27pp      lean down  0.42pp    strong down  0.46pp    strong
-2027Q2   down  0.07pp      weak                no call down  0.95pp    strong   up  0.08pp      weak
+2027Q1   down  0.06pp      weak   up  0.27pp      lean down  0.43pp    strong down  0.46pp    strong
+2027Q2   down  0.07pp      weak                no call down  0.96pp    strong   up  0.08pp      weak
   growth QoQ votes for 2026Q4: GDP reversal -0.38pp, real-PCE reversal -0.20pp -> AGREE: call (73% backtested)
   backtested hit rates by call and conviction: results_us/us_direction_conviction.csv
 
 === Next 6 CPI prints (bottom-up decomposition, MoM %) ===
          mom_pct  contrib_gasoline  contrib_shelter  contrib_core_goods  contrib_supercore  yoy_pct
-2026-11   -0.074            -0.264            0.084               0.007              0.049    3.742
-2026-12    0.187             0.000            0.084               0.005              0.049    3.627
-2027-01    0.186             0.000            0.083               0.004              0.049    3.643
-2027-02    0.186             0.000            0.083               0.004              0.049    3.559
-2027-03    0.183             0.000            0.083               0.002              0.049    2.859
-2027-04    0.182             0.000            0.084              -0.000              0.049    2.391
+2026-11   -0.076            -0.264            0.084               0.007              0.047    3.739
+2026-12    0.185             0.000            0.084               0.005              0.047    3.623
+2027-01    0.183             0.000            0.083               0.004              0.047    3.636
+2027-02    0.184             0.000            0.083               0.004              0.047    3.550
+2027-03    0.181             0.000            0.083               0.001              0.047    2.847
+2027-04    0.180             0.000            0.084              -0.001              0.047    2.377
 
 Deadband for low_conviction: +/-0.1pp. Measured accuracy of these calls is in the README.
 Note: the growth path past the nowcast quarter is the pace above plus the rate
