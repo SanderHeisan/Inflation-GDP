@@ -1,7 +1,7 @@
 {
  "meta": {
-  "asof": "09 Dec 2026",
-  "asof_iso": "2026-12-09",
+  "asof": "10 Dec 2026",
+  "asof_iso": "2026-12-10",
   "cpi_through": "Oct 2026",
   "gdp_through": "Q3 2026",
   "next_cpi_month": "Nov 2026",
@@ -14,7 +14,7 @@
   "mg_last": "2026-10",
   "hedgeye_monthly_asof": "mid-Sep 2026",
   "wti_last_cpi": 102.06636363636363,
-  "wti_now": 86.72,
+  "wti_now": 85.29333333333334,
   "pump_now": 3.464,
   "pump_mom": -9.319371727748681,
   "rent_yoy": 2.90961254025881,
@@ -1370,7 +1370,7 @@
    "label": "Dec 2026",
    "realized": false,
    "partial": true,
-   "wti": 86.72,
+   "wti": 85.29333333333334,
    "pump": 3.464,
    "gas_cpi_mom": null,
    "push": -0.15118088197805074
