@@ -3,7 +3,7 @@ US GIP Quad Map | real data | CPI through 2026-10, GDP through 2026Q3
   CPI blocks : shelter b=0.38 a=2.20   supercore b=0.68   market rents 2.9% YoY
   growth     : nowcast 0.64% QoQ (k=1 months in), then pace mode 'potential' = 0.50% QoQ (2.0% annualized); trailing median was 0.78% = 3.2%
   energy     : WTI $102 at the last CPI month, 2 later month(s) of pump prices observed (incl. the month in progress); pump slope 0.95
-  rates      : fed funds 3.89% (2026-12), -0.01pp over 4q, -0.76pp over 8q; drag sensitivity -0.096pp/q per 1pp (raw fit -0.096, n=261, 1960Q1..2026Q3); path market-implied steps supplied
+  rates      : fed funds 3.92% (2026-12), -0.00pp over 4q, -0.76pp over 8q; drag sensitivity -0.096pp/q per 1pp (raw fit -0.096, n=261, 1960Q1..2026Q3); path market-implied steps supplied
 
 === The consumer (published data, vs its own trailing decade) ===
   real consumer spending : +2.50% YoY (2026-10); last quarter +4.2% ann. vs trailing median +3.4%; 10y percentile 54%
@@ -15,7 +15,7 @@ US GIP Quad Map | real data | CPI through 2026-10, GDP through 2026Q3
   consumer sentiment     : 48.0 (2026-10); 10y percentile 0% depressed (bottom decile: next-quarter GDP QoQ HIGHER 63% historically)
   household net worth    : $197.6T (2026Q2), +14.3T on the quarter, +12.7% YoY; 10y percentile 87% ELEVATED (top quintile: growth YoY decelerating 3-4q later 61-68% historically)
   30y mortgage rate      : 7.22% (2026-12), +1.02pp over 4q; 10y percentile of the change 85% rising (top quintile: weak signal, 57%)
-  fed funds              : 3.89% (2026-12), -0.01pp over 4q
+  fed funds              : 3.92% (2026-12), -0.00pp over 4q
   real disposable income : +1.61% YoY (2026-10); 10y percentile 23%
   saving rate            : 4.1% (2026-10); 10y percentile 13%
 
