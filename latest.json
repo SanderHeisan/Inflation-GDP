@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-15T11:07:15+00:00",
- "asof": "2026-12-15",
+ "generated_utc": "2026-12-16T06:55:06+00:00",
+ "asof": "2026-12-16",
  "cpi_through": "Nov 2026",
  "gdp_through": "Q3 2026",
  "regimes": {
@@ -45,7 +45,7 @@
    "realized": false,
    "growth_yoy": 2.89,
    "growth_dir": "up",
-   "inflation_yoy": 3.72,
+   "inflation_yoy": 3.71,
    "inflation_dir": "up",
    "backtest_hit": 0.6403508771929824
   },
@@ -58,7 +58,7 @@
    "realized": false,
    "growth_yoy": 2.83,
    "growth_dir": "down",
-   "inflation_yoy": 3.2,
+   "inflation_yoy": 3.17,
    "inflation_dir": "down",
    "backtest_hit": 0.3783783783783784
   },
@@ -71,7 +71,7 @@
    "realized": false,
    "growth_yoy": 2.76,
    "growth_dir": "down",
-   "inflation_yoy": 2.26,
+   "inflation_yoy": 2.23,
    "inflation_dir": "down",
    "backtest_hit": 0.3888888888888889
   },
@@ -84,7 +84,7 @@
    "realized": false,
    "growth_yoy": 2.12,
    "growth_dir": "down",
-   "inflation_yoy": 2.39,
+   "inflation_yoy": 2.36,
    "inflation_dir": "up",
    "backtest_hit": 0.3523809523809524
   },
@@ -97,7 +97,7 @@
    "realized": false,
    "growth_yoy": 1.89,
    "growth_dir": "down",
-   "inflation_yoy": 2.09,
+   "inflation_yoy": 2.06,
    "inflation_dir": "down",
    "backtest_hit": 0.2549019607843137
   },
@@ -137,7 +137,7 @@
    "called_asof": "2026-08-31",
    "called_too_close": false,
    "called_growth_yoy": 2.0299662466442436,
-   "called_cpi_yoy": 3.204404723248211
+   "called_cpi_yoy": 3.204169978551752
   },
   {
    "month": "2026-10",
@@ -160,7 +160,7 @@
    "called_asof": "2026-09-30",
    "called_too_close": false,
    "called_growth_yoy": 2.5318936284791427,
-   "called_cpi_yoy": 3.606163175601229
+   "called_cpi_yoy": 3.6057082434814536
   },
   {
    "month": "2026-11",
@@ -183,7 +183,7 @@
    "called_asof": "2026-10-31",
    "called_too_close": false,
    "called_growth_yoy": 2.4975981127157265,
-   "called_cpi_yoy": 3.876700458530702
+   "called_cpi_yoy": 3.8759327742872163
   },
   {
    "month": "2026-12",
@@ -196,8 +196,8 @@
    "growth_dir": "up",
    "growth_conviction": "call (0.15-0.30pp)",
    "growth_hit": 0.8888888888888888,
-   "cpi_yoy": 3.47,
-   "cpi_mom": 0.04,
+   "cpi_yoy": 3.43,
+   "cpi_mom": 0.01,
    "cpi_dir": "down",
    "cpi_conviction": "good",
    "cpi_hit": 0.895,
@@ -206,7 +206,7 @@
    "called_asof": "2026-11-30",
    "called_too_close": false,
    "called_growth_yoy": 2.3796582329015603,
-   "called_cpi_yoy": 3.6273207222998316
+   "called_cpi_yoy": 3.6261862290704494
   },
   {
    "month": "2027-01",
@@ -219,7 +219,7 @@
    "growth_dir": "up",
    "growth_conviction": "strong (>0.30pp)",
    "growth_hit": 1.0,
-   "cpi_yoy": 3.48,
+   "cpi_yoy": 3.45,
    "cpi_mom": 0.19,
    "cpi_dir": "up",
    "cpi_conviction": "toss-up",
@@ -237,7 +237,7 @@
    "growth_dir": "down",
    "growth_conviction": "toss-up (<0.05pp)",
    "growth_hit": null,
-   "cpi_yoy": 3.4,
+   "cpi_yoy": 3.37,
    "cpi_mom": 0.19,
    "cpi_dir": "down",
    "cpi_conviction": "lean",
@@ -255,7 +255,7 @@
    "growth_dir": "down",
    "growth_conviction": "toss-up (<0.05pp)",
    "growth_hit": null,
-   "cpi_yoy": 2.71,
+   "cpi_yoy": 2.68,
    "cpi_mom": 0.19,
    "cpi_dir": "down",
    "cpi_conviction": "strong",
@@ -273,7 +273,7 @@
    "growth_dir": "down",
    "growth_conviction": "toss-up (<0.05pp)",
    "growth_hit": null,
-   "cpi_yoy": 2.24,
+   "cpi_yoy": 2.21,
    "cpi_mom": 0.19,
    "cpi_dir": "down",
    "cpi_conviction": "strong",
@@ -291,7 +291,7 @@
    "growth_dir": "down",
    "growth_conviction": "lean (0.05-0.15pp)",
    "growth_hit": null,
-   "cpi_yoy": 1.95,
+   "cpi_yoy": 1.92,
    "cpi_mom": 0.19,
    "cpi_dir": "down",
    "cpi_conviction": "good",
@@ -309,7 +309,7 @@
    "growth_dir": "down",
    "growth_conviction": "lean (0.05-0.15pp)",
    "growth_hit": null,
-   "cpi_yoy": 2.58,
+   "cpi_yoy": 2.54,
    "cpi_mom": 0.19,
    "cpi_dir": "up",
    "cpi_conviction": "strong",
@@ -327,7 +327,7 @@
    "growth_dir": "up",
    "growth_conviction": "lean (0.05-0.15pp)",
    "growth_hit": null,
-   "cpi_yoy": 2.69,
+   "cpi_yoy": 2.66,
    "cpi_mom": 0.19,
    "cpi_dir": "up",
    "cpi_conviction": "lean",
@@ -345,7 +345,7 @@
    "growth_dir": "down",
    "growth_conviction": "call (0.15-0.30pp)",
    "growth_hit": null,
-   "cpi_yoy": 2.48,
+   "cpi_yoy": 2.45,
    "cpi_mom": 0.19,
    "cpi_dir": "down",
    "cpi_conviction": "good",
@@ -363,7 +363,7 @@
    "growth_dir": "up",
    "growth_conviction": "lean (0.05-0.15pp)",
    "growth_hit": null,
-   "cpi_yoy": 2.01,
+   "cpi_yoy": 1.98,
    "cpi_mom": 0.19,
    "cpi_dir": "down",
    "cpi_conviction": "strong",
@@ -381,7 +381,7 @@
    "growth_dir": "up",
    "growth_conviction": "call (0.15-0.30pp)",
    "growth_hit": null,
-   "cpi_yoy": 1.85,
+   "cpi_yoy": 1.82,
    "cpi_mom": 0.19,
    "cpi_dir": "down",
    "cpi_conviction": "good",
@@ -399,7 +399,7 @@
    "growth_dir": "up",
    "growth_conviction": "toss-up (<0.05pp)",
    "growth_hit": null,
-   "cpi_yoy": 2.13,
+   "cpi_yoy": 2.1,
    "cpi_mom": 0.19,
    "cpi_dir": "up",
    "cpi_conviction": "good",
@@ -453,7 +453,7 @@
    "growth_dir": "down",
    "growth_conviction": "toss-up (<0.05pp)",
    "growth_hit": null,
-   "cpi_yoy": 2.28,
+   "cpi_yoy": 2.29,
    "cpi_mom": 0.19,
    "cpi_dir": "up",
    "cpi_conviction": "toss-up",
@@ -547,17 +547,17 @@
   {
    "key": "inflation_next",
    "title": "The next inflation print, Dec 2026",
-   "text": "+0.04% on the month, 3.47% year over year (down from 3.73%). Gasoline adds -0.15 points (pump prices are -9.3% this month so far), rents +0.08, everything else +0.11."
+   "text": "+0.01% on the month, 3.43% year over year (down from 3.73%). Gasoline adds -0.18 points (pump prices are -10.2% this month so far), rents +0.08, everything else +0.11."
   },
   {
    "key": "inflation_path",
    "title": "The inflation path",
-   "text": "Inflation tops out at 3.48% in Jan 2027 and falls to 1.85% by Oct 2027. Much of the fall is arithmetic rather than forecast: the largest monthly price rises of the past year drop out of the twelve-month comparison one by one, and those months carry the strongest calls."
+   "text": "Inflation tops out at 3.45% in Jan 2027 and falls to 1.82% by Oct 2027. Much of the fall is arithmetic rather than forecast: the largest monthly price rises of the past year drop out of the twelve-month comparison one by one, and those months carry the strongest calls."
   },
   {
    "key": "energy",
    "title": "Oil and the pump",
-   "text": "Oil is $85 a barrel against $89 in Nov 2026, and the pump price is $3.46 a gallon. In the data since 2000, $1 on a barrel of oil has been worth about 0.03 points on inflation, and pump prices follow oil by a few weeks."
+   "text": "Oil is $85 a barrel against $89 in Nov 2026, and the pump price is $3.43 a gallon. In the data since 2000, $1 on a barrel of oil has been worth about 0.03 points on inflation, and pump prices follow oil by a few weeks."
   },
   {
    "key": "rents_wages",
@@ -577,7 +577,7 @@
   {
    "key": "rates",
    "title": "Interest rates",
-   "text": "The Fed funds rate was 3.94% through December 2026, and the market path reaches 4.63% by July 2027. Rate changes reach growth with a lag: about 0.4 points of annual growth per 1 point of change, two to six quarters later. The Fed cut 0.7 points over the last two years, so the cuts still help growth for now; the new hikes start to bite in Q3 2027."
+   "text": "The Fed funds rate was 3.98% through December 2026, and the market path reaches 4.63% by July 2027. Rate changes reach growth with a lag: about 0.4 points of annual growth per 1 point of change, two to six quarters later. The Fed cut 0.7 points over the last two years, so the cuts still help growth for now; the new hikes start to bite in Q3 2027."
   },
   {
    "key": "consumer",
@@ -597,10 +597,10 @@
   {
    "key": "pump",
    "label": "Pump price",
-   "value": "$3.46 a gallon",
-   "change": "-9.3% this month so far",
+   "value": "$3.43 a gallon",
+   "change": "-10.2% this month so far",
    "level": "",
-   "note": "Adds -0.15 points to Dec 2026 inflation; pump prices follow oil by a few weeks."
+   "note": "Adds -0.18 points to Dec 2026 inflation; pump prices follow oil by a few weeks."
   },
   {
    "key": "rents",
@@ -637,7 +637,7 @@
   {
    "key": "fed_funds",
    "label": "Fed funds rate",
-   "value": "3.94%",
+   "value": "3.98%",
    "change": "-0.7 points over two years",
    "level": "normal against the last ten years",
    "note": "Market path to 4.63% by July 2027; hikes reach growth two to six quarters later, biting from Q3 2027."
@@ -692,7 +692,7 @@
   }
  ],
  "sectors": {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "funds": {
    "SPY": "S&P 500",
    "XLE": "Energy",
