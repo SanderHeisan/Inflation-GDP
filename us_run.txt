@@ -10,11 +10,11 @@ US GIP Quad Map | real data | CPI through 2026-11, GDP through 2026Q3
     durable goods           : +3.9% YoY, +6.5% 3m ann. (2026-10); 10y percentile 49%
     nondurable goods        : +2.4% YoY, +4.6% 3m ann. (2026-10); 10y percentile 46%
     services                : +2.3% YoY, +1.8% 3m ann. (2026-10); 10y percentile 41%
-    real retail sales       : +2.5% YoY, +4.7% 3m ann. (2026-10); 10y percentile 77%
+    real retail sales       : +2.4% YoY, +0.8% 3m ann. (2026-11); 10y percentile 74%
     consumer credit outstanding: +2.8% YoY, +3.1% 3m ann. (2026-10); 10y percentile 38%
   consumer sentiment     : 48.0 (2026-10); 10y percentile 0% depressed (bottom decile: next-quarter GDP QoQ HIGHER 63% historically)
   household net worth    : $196.3T (2026Q3), -1.3T on the quarter, +8.7% YoY; 10y percentile 69%
-  30y mortgage rate      : 7.22% (2026-12), +1.02pp over 4q; 10y percentile of the change 85% rising (top quintile: weak signal, 57%)
+  30y mortgage rate      : 7.20% (2026-12), +1.01pp over 4q; 10y percentile of the change 85% rising (top quintile: weak signal, 57%)
   fed funds              : 3.99% (2026-12), +0.02pp over 4q
   real disposable income : +1.61% YoY (2026-10); 10y percentile 23%
   saving rate            : 4.1% (2026-10); 10y percentile 13%
@@ -27,12 +27,12 @@ US GIP Quad Map | real data | CPI through 2026-11, GDP through 2026Q3
   2026-08  actual    MoM +0.49%  YoY 2.13% (+0.43pp up)
   2026-09  actual    MoM +0.14%  YoY 2.18% (+0.05pp up)
   2026-10  actual    MoM -0.04%  YoY 2.09% (-0.09pp down)
-  2026-11  nowcast   MoM +0.21%  YoY 2.16% (+0.07pp up)  [1/5 components in]
-  2026-12  forecast  MoM +0.22%  YoY 2.41% (+0.25pp up)  [0/5 components in]
-  2027-01  forecast  MoM +0.22%  YoY 2.75% (+0.34pp up)  [0/5 components in]
-  call for 2026-11: up   0.07pp lean (0.05-0.15pp)   -> right 71% of the time (nowcast)
-  call for 2026-12: up   0.25pp call (0.15-0.30pp)   -> right 93% of the time (forecast)
-  call for 2027-01: up   0.34pp strong (>0.30pp)     -> right 100% of the time (forecast)
+  2026-11  nowcast   MoM +0.15%  YoY 2.10% (+0.01pp up)  [3/5 components in]
+  2026-12  forecast  MoM +0.21%  YoY 2.34% (+0.24pp up)  [0/5 components in]
+  2027-01  forecast  MoM +0.21%  YoY 2.66% (+0.33pp up)  [0/5 components in]
+  call for 2026-11: up   0.01pp toss-up (<0.05pp)    -> right 65% of the time (nowcast)
+  call for 2026-12: up   0.24pp call (0.15-0.30pp)   -> right 93% of the time (forecast)
+  call for 2027-01: up   0.33pp strong (>0.30pp)     -> right 100% of the time (forecast)
   Agrees with the QUARTER's GDP direction about 2 months in 3; the third is inventories, imports and government.
 
 === The rate channel (policy rate -> growth, 2-6 quarters later) ===
