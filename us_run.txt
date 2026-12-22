@@ -57,12 +57,12 @@ US GIP Quad Map | real data | CPI through 2026-11, GDP through 2026Q3
 2026Q1        2.64           2.70      0.59        -0.03     1    Goldilocks            True      False
 2026Q2        2.19           3.80     -0.45         1.10     3   Stagflation           False      False
 2026Q3        2.29           3.46      0.10        -0.35     1    Goldilocks            True      False
-2026Q4        2.91           3.71      0.62         0.25     2     Reflation           False       True
-2027Q1        2.84           3.17     -0.06        -0.54     4  Disinflation            True       True
-2027Q2        2.77           2.22     -0.07        -0.94     4  Disinflation            True       True
-2027Q3        2.14           2.36     -0.63         0.13     3   Stagflation           False       True
-2027Q4        1.89           2.06     -0.25        -0.29     4  Disinflation           False       True
-2028Q1        1.74           2.29     -0.15         0.22     3   Stagflation           False       True
+2026Q4        2.91           3.69      0.62         0.24     2     Reflation           False       True
+2027Q1        2.84           3.14     -0.06        -0.56     4  Disinflation            True       True
+2027Q2        2.77           2.19     -0.07        -0.94     4  Disinflation            True       True
+2027Q3        2.14           2.33     -0.63         0.13     3   Stagflation           False       True
+2027Q4        1.89           2.04     -0.25        -0.28     4  Disinflation           False       True
+2028Q1        1.74           2.29     -0.15         0.24     3   Stagflation           False       True
 
 === Quad flips (the tradeable events) ===
         quad         label  projected
@@ -77,20 +77,20 @@ US GIP Quad Map | real data | CPI through 2026-11, GDP through 2026Q3
 
 === Direction calls (accelerating / decelerating) ===
 quarter              growth YoY             growth QoQ          inflation YoY          inflation QoQ
-2026Q4     up  0.62pp    strong down  0.29pp      call   up  0.25pp      weak   up  0.43pp    strong
-2027Q1   down  0.06pp      weak   up  0.27pp      lean down  0.54pp    strong down  0.51pp    strong
-2027Q2   down  0.07pp      weak                no call down  0.94pp    strong   up  0.20pp      weak
+2026Q4     up  0.62pp    strong down  0.29pp      call   up  0.24pp      weak   up  0.42pp    strong
+2027Q1   down  0.06pp      weak   up  0.27pp      lean down  0.56pp    strong down  0.52pp    strong
+2027Q2   down  0.07pp      weak                no call down  0.94pp    strong   up  0.22pp      weak
   growth QoQ votes for 2026Q4: GDP reversal -0.38pp, real-PCE reversal -0.20pp -> AGREE: call (73% backtested)
   backtested hit rates by call and conviction: results_us/us_direction_conviction.csv
 
 === Next 6 CPI prints (bottom-up decomposition, MoM %) ===
          mom_pct  contrib_gasoline  contrib_shelter  contrib_core_goods  contrib_supercore  yoy_pct
-2026-12    0.008            -0.182            0.083               0.005              0.047    3.433
-2027-01    0.189             0.000            0.083               0.004              0.047    3.452
-2027-02    0.189             0.000            0.083               0.004              0.047    3.371
-2027-03    0.186             0.000            0.083               0.001              0.047    2.675
-2027-04    0.185             0.000            0.084              -0.001              0.047    2.212
-2027-05    0.186             0.000            0.085              -0.001              0.047    1.920
+2026-12   -0.021            -0.211            0.083               0.005              0.047    3.403
+2027-01    0.189             0.000            0.083               0.004              0.047    3.421
+2027-02    0.189             0.000            0.083               0.004              0.047    3.341
+2027-03    0.186             0.000            0.083               0.001              0.047    2.645
+2027-04    0.185             0.000            0.084              -0.001              0.047    2.181
+2027-05    0.186             0.000            0.085              -0.001              0.047    1.890
 
 Deadband for low_conviction: +/-0.1pp. Measured accuracy of these calls is in the README.
 Note: the growth path past the nowcast quarter is the pace above plus the rate
