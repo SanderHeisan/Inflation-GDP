@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-25T19:30:06+00:00",
- "asof": "2026-12-25",
+ "generated_utc": "2026-12-28T23:33:00+00:00",
+ "asof": "2026-12-28",
  "cpi_through": "Nov 2026",
  "gdp_through": "Q3 2026",
  "regimes": {
@@ -43,7 +43,7 @@
    "regime_name": "Heating",
    "too_close_to_call": false,
    "realized": false,
-   "growth_yoy": 2.9,
+   "growth_yoy": 2.89,
    "growth_dir": "up",
    "inflation_yoy": 3.69,
    "inflation_dir": "up",
@@ -69,7 +69,7 @@
    "regime_name": "Cooling",
    "too_close_to_call": true,
    "realized": false,
-   "growth_yoy": 2.77,
+   "growth_yoy": 2.76,
    "growth_dir": "down",
    "inflation_yoy": 2.19,
    "inflation_dir": "down",
@@ -82,7 +82,7 @@
    "regime_name": "Squeeze",
    "too_close_to_call": false,
    "realized": false,
-   "growth_yoy": 2.14,
+   "growth_yoy": 2.13,
    "growth_dir": "down",
    "inflation_yoy": 2.33,
    "inflation_dir": "up",
@@ -255,7 +255,7 @@
    "growth_dir": "down",
    "growth_conviction": "toss-up (<0.05pp)",
    "growth_hit": null,
-   "cpi_yoy": 2.65,
+   "cpi_yoy": 2.64,
    "cpi_mom": 0.19,
    "cpi_dir": "down",
    "cpi_conviction": "strong",
@@ -567,7 +567,7 @@
   {
    "key": "growth_now",
    "title": "Growth this quarter, Q4 2026",
-   "text": "About +2.6% annualized, estimated from jobs, industrial production, retail sales and jobless claims with 1 of 3 months in. That beats the +0.2% pace of the same quarter last year, so year-over-year growth rises to 2.9%."
+   "text": "About +2.6% annualized, estimated from jobs, industrial production, retail sales and jobless claims with 2 of 3 months in. That beats the +0.2% pace of the same quarter last year, so year-over-year growth rises to 2.9%."
   },
   {
    "key": "growth_after",
@@ -577,7 +577,7 @@
   {
    "key": "rates",
    "title": "Interest rates",
-   "text": "The Fed funds rate was 4.04% through December 2026, and the market path reaches 4.63% by July 2027. Rate changes reach growth with a lag: about 0.4 points of annual growth per 1 point of change, two to six quarters later. The Fed cut 0.7 points over the last two years, so the cuts still help growth for now; the new hikes start to bite in Q3 2027."
+   "text": "The Fed funds rate was 4.05% through December 2026, and the market path reaches 4.63% by July 2027. Rate changes reach growth with a lag: about 0.4 points of annual growth per 1 point of change, two to six quarters later. The Fed cut 0.7 points over the last two years, so the cuts still help growth for now; the new hikes start to bite in Q3 2027."
   },
   {
    "key": "consumer",
@@ -624,7 +624,7 @@
    "value": "+2.6% annualized",
    "change": "bar to beat +0.2%",
    "level": "",
-   "note": "1 of 3 months in; year-over-year growth rises to 2.9%."
+   "note": "2 of 3 months in; year-over-year growth rises to 2.9%."
   },
   {
    "key": "pace_after",
@@ -637,7 +637,7 @@
   {
    "key": "fed_funds",
    "label": "Fed funds rate",
-   "value": "4.04%",
+   "value": "4.05%",
    "change": "-0.7 points over two years",
    "level": "normal against the last ten years",
    "note": "Market path to 4.63% by July 2027; hikes reach growth two to six quarters later, biting from Q3 2027."
@@ -692,7 +692,7 @@
   }
  ],
  "sectors": {
-  "generated": "2026-12-25",
+  "generated": "2026-12-28",
   "funds": {
    "SPY": "S&P 500",
    "XLE": "Energy",
@@ -2053,7 +2053,7 @@
    "regimes": {
     "1": {
      "n": 36,
-     "spy_mean": 1.77,
+     "spy_mean": 1.76,
      "spy_hit": 0.69,
      "best": [
       {
@@ -2070,8 +2070,8 @@
       {
        "fund": "XLY",
        "name": "Consumer discretionary",
-       "mean": 2.19,
-       "excess": 0.42,
+       "mean": 2.18,
+       "excess": 0.41,
        "hit": 0.69,
        "n": 36,
        "beat": 0.56,
@@ -2081,8 +2081,8 @@
       {
        "fund": "XLE",
        "name": "Energy",
-       "mean": 2.12,
-       "excess": 0.35,
+       "mean": 2.13,
+       "excess": 0.37,
        "hit": 0.5,
        "n": 36,
        "beat": 0.42,
@@ -2095,7 +2095,7 @@
        "fund": "TLT",
        "name": "Long Treasuries (20+ years)",
        "mean": -0.19,
-       "excess": -1.96,
+       "excess": -1.95,
        "hit": 0.47,
        "n": 36,
        "beat": 0.25,
@@ -2106,7 +2106,7 @@
        "fund": "IEF",
        "name": "Treasuries (7 to 10 years)",
        "mean": 0.07,
-       "excess": -1.7,
+       "excess": -1.69,
        "hit": 0.58,
        "n": 36,
        "beat": 0.28,
@@ -2114,14 +2114,14 @@
        "beat_d": 36
       },
       {
-       "fund": "XLP",
-       "name": "Consumer staples",
-       "mean": 0.23,
+       "fund": "XLU",
+       "name": "Utilities",
+       "mean": 0.24,
        "excess": -1.53,
-       "hit": 0.5,
+       "hit": 0.61,
        "n": 36,
-       "beat": 0.25,
-       "beat_n": 9,
+       "beat": 0.36,
+       "beat_n": 13,
        "beat_d": 36
       }
      ]
@@ -2360,7 +2360,7 @@
      "all_n": 120,
      "all_beat_n": null,
      "all_beat_d": null,
-     "r1": 1.77,
+     "r1": 1.76,
      "r1_n": 36,
      "r1_beat_n": null,
      "r1_beat_d": null,
@@ -2384,7 +2384,7 @@
      "all_n": 120,
      "all_beat_n": 51,
      "all_beat_d": 120,
-     "r1": 2.12,
+     "r1": 2.13,
      "r1_n": 36,
      "r1_beat_n": 15,
      "r1_beat_d": 36,
@@ -2408,7 +2408,7 @@
      "all_n": 120,
      "all_beat_n": 61,
      "all_beat_d": 120,
-     "r1": 0.88,
+     "r1": 0.87,
      "r1_n": 36,
      "r1_beat_n": 16,
      "r1_beat_d": 36,
@@ -2504,7 +2504,7 @@
      "all_n": 120,
      "all_beat_n": 50,
      "all_beat_d": 120,
-     "r1": 0.23,
+     "r1": 0.24,
      "r1_n": 36,
      "r1_beat_n": 9,
      "r1_beat_d": 36,
@@ -2528,7 +2528,7 @@
      "all_n": 120,
      "all_beat_n": 55,
      "all_beat_d": 120,
-     "r1": 2.19,
+     "r1": 2.18,
      "r1_n": 36,
      "r1_beat_n": 20,
      "r1_beat_d": 36,
@@ -2572,11 +2572,11 @@
     {
      "fund": "XLB",
      "name": "Materials",
-     "all": 0.89,
+     "all": 0.9,
      "all_n": 120,
      "all_beat_n": 53,
      "all_beat_d": 120,
-     "r1": 1.21,
+     "r1": 1.22,
      "r1_n": 36,
      "r1_beat_n": 17,
      "r1_beat_d": 36,
@@ -2620,11 +2620,11 @@
     {
      "fund": "XLC",
      "name": "Communication services",
-     "all": 1.09,
+     "all": 1.08,
      "all_n": 102,
      "all_beat_n": 54,
      "all_beat_d": 102,
-     "r1": 1.46,
+     "r1": 1.43,
      "r1_n": 32,
      "r1_beat_n": 15,
      "r1_beat_d": 32,
@@ -2692,11 +2692,11 @@
     {
      "fund": "GLD",
      "name": "Gold",
-     "all": 1.03,
+     "all": 1.02,
      "all_n": 120,
      "all_beat_n": 55,
      "all_beat_d": 120,
-     "r1": 1.69,
+     "r1": 1.67,
      "r1_n": 36,
      "r1_beat_n": 16,
      "r1_beat_d": 36,

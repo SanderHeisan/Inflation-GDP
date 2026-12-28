@@ -1,9 +1,9 @@
 
 US GIP Quad Map | real data | CPI through 2026-11, GDP through 2026Q3
   CPI blocks : shelter b=0.38 a=2.21   supercore b=0.67   market rents 3.1% YoY
-  growth     : nowcast 0.65% QoQ (k=1 months in), then pace mode 'potential' = 0.50% QoQ (2.0% annualized); trailing median was 0.78% = 3.2%
+  growth     : nowcast 0.65% QoQ (k=2 months in), then pace mode 'potential' = 0.50% QoQ (2.0% annualized); trailing median was 0.78% = 3.2%
   energy     : WTI $89 at the last CPI month, 1 later month(s) of pump prices observed (incl. the month in progress); pump slope 0.95
-  rates      : fed funds 4.04% (2026-12), +0.04pp over 4q, -0.72pp over 8q; drag sensitivity -0.096pp/q per 1pp (raw fit -0.096, n=261, 1960Q1..2026Q3); path market-implied steps supplied
+  rates      : fed funds 4.05% (2026-12), +0.04pp over 4q, -0.71pp over 8q; drag sensitivity -0.096pp/q per 1pp (raw fit -0.096, n=261, 1960Q1..2026Q3); path market-implied steps supplied
 
 === The consumer (published data, vs its own trailing decade) ===
   real consumer spending : +2.37% YoY (2026-10); last quarter +3.9% ann. vs trailing median +3.4%; 10y percentile 54%
@@ -15,7 +15,7 @@ US GIP Quad Map | real data | CPI through 2026-11, GDP through 2026Q3
   consumer sentiment     : 51.5 (2026-11); 10y percentile 3% depressed (bottom decile: next-quarter GDP QoQ HIGHER 63% historically)
   household net worth    : $196.3T (2026Q3), -1.3T on the quarter, +8.7% YoY; 10y percentile 69%
   30y mortgage rate      : 7.20% (2026-12), +1.01pp over 4q; 10y percentile of the change 85% rising (top quintile: weak signal, 57%)
-  fed funds              : 4.04% (2026-12), +0.04pp over 4q
+  fed funds              : 4.05% (2026-12), +0.04pp over 4q
   real disposable income : +1.58% YoY (2026-10); 10y percentile 23%
   saving rate            : 4.3% (2026-10); 10y percentile 13%
 
@@ -57,11 +57,11 @@ US GIP Quad Map | real data | CPI through 2026-11, GDP through 2026Q3
 2026Q1        2.64           2.70      0.59        -0.03     1    Goldilocks            True      False
 2026Q2        2.19           3.80     -0.45         1.10     3   Stagflation           False      False
 2026Q3        2.28           3.46      0.09        -0.35     1    Goldilocks            True      False
-2026Q4        2.90           3.69      0.62         0.24     2     Reflation           False       True
+2026Q4        2.89           3.69      0.61         0.24     2     Reflation           False       True
 2027Q1        2.83           3.14     -0.06        -0.56     4  Disinflation            True       True
-2027Q2        2.77           2.19     -0.07        -0.94     4  Disinflation            True       True
-2027Q3        2.14           2.33     -0.62         0.13     3   Stagflation           False       True
-2027Q4        1.89           2.04     -0.25        -0.28     4  Disinflation           False       True
+2027Q2        2.76           2.19     -0.07        -0.94     4  Disinflation            True       True
+2027Q3        2.13           2.33     -0.62         0.13     3   Stagflation           False       True
+2027Q4        1.89           2.04     -0.24        -0.29     4  Disinflation           False       True
 2028Q1        1.74           2.29     -0.15         0.24     3   Stagflation           False       True
 
 === Quad flips (the tradeable events) ===
@@ -77,7 +77,7 @@ US GIP Quad Map | real data | CPI through 2026-11, GDP through 2026Q3
 
 === Direction calls (accelerating / decelerating) ===
 quarter              growth YoY             growth QoQ          inflation YoY          inflation QoQ
-2026Q4     up  0.62pp    strong down  0.26pp      call   up  0.24pp      weak   up  0.42pp    strong
+2026Q4     up  0.61pp    strong down  0.26pp      call   up  0.24pp      weak   up  0.42pp    strong
 2027Q1   down  0.06pp      weak   up  0.27pp      lean down  0.56pp    strong down  0.52pp    strong
 2027Q2   down  0.07pp      weak                no call down  0.94pp    strong   up  0.22pp      weak
   growth QoQ votes for 2026Q4: GDP reversal -0.38pp, real-PCE reversal -0.14pp -> AGREE: call (73% backtested)
