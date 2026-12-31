@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-30T20:28:24+00:00",
- "asof": "2026-12-30",
+ "generated_utc": "2026-12-31T13:49:34+00:00",
+ "asof": "2026-12-31",
  "cpi_through": "Nov 2026",
  "gdp_through": "Q3 2026",
  "regimes": {
@@ -692,7 +692,7 @@
   }
  ],
  "sectors": {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "funds": {
    "SPY": "S&P 500",
    "XLE": "Energy",
@@ -2094,8 +2094,8 @@
       {
        "fund": "TLT",
        "name": "Long Treasuries (20+ years)",
-       "mean": -0.2,
-       "excess": -1.93,
+       "mean": -0.21,
+       "excess": -1.94,
        "hit": 0.47,
        "n": 36,
        "beat": 0.25,
@@ -2105,7 +2105,7 @@
       {
        "fund": "IEF",
        "name": "Treasuries (7 to 10 years)",
-       "mean": 0.07,
+       "mean": 0.06,
        "excess": -1.66,
        "hit": 0.58,
        "n": 36,
@@ -2480,7 +2480,7 @@
      "all_n": 120,
      "all_beat_n": 58,
      "all_beat_d": 120,
-     "r1": 1.57,
+     "r1": 1.58,
      "r1_n": 36,
      "r1_beat_n": 17,
      "r1_beat_d": 36,
@@ -2648,7 +2648,7 @@
      "all_n": 120,
      "all_beat_n": 41,
      "all_beat_d": 120,
-     "r1": -0.2,
+     "r1": -0.21,
      "r1_n": 36,
      "r1_beat_n": 9,
      "r1_beat_d": 36,
@@ -2672,7 +2672,7 @@
      "all_n": 120,
      "all_beat_n": 40,
      "all_beat_d": 120,
-     "r1": 0.07,
+     "r1": 0.06,
      "r1_n": 36,
      "r1_beat_n": 10,
      "r1_beat_d": 36,
