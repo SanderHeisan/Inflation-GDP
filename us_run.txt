@@ -14,7 +14,7 @@ US GIP Quad Map | real data | CPI through 2026-11, GDP through 2026Q3
     consumer credit outstanding: +2.8% YoY, +3.1% 3m ann. (2026-10); 10y percentile 38%
   consumer sentiment     : 51.5 (2026-11); 10y percentile 3% depressed (bottom decile: next-quarter GDP QoQ HIGHER 63% historically)
   household net worth    : $196.3T (2026Q3), -1.3T on the quarter, +8.7% YoY; 10y percentile 69%
-  30y mortgage rate      : 7.20% (2026-12), +1.01pp over 4q; 10y percentile of the change 85% rising (top quintile: weak signal, 57%)
+  30y mortgage rate      : 7.21% (2026-12), +1.02pp over 4q; 10y percentile of the change 85% rising (top quintile: weak signal, 57%)
   fed funds              : 4.06% (2026-12), +0.05pp over 4q
   real disposable income : +1.69% YoY (2026-11); 10y percentile 26%
   saving rate            : 4.2% (2026-11); 10y percentile 13%

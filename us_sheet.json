@@ -1,7 +1,7 @@
 {
  "meta": {
-  "asof": "31 Dec 2026",
-  "asof_iso": "2026-12-31",
+  "asof": "01 Jan 2027",
+  "asof_iso": "2027-01-01",
   "cpi_through": "Nov 2026",
   "gdp_through": "Q3 2026",
   "next_cpi_month": "Dec 2026",
@@ -1357,7 +1357,7 @@
   {
    "label": "Dec 2026",
    "realized": false,
-   "partial": true,
+   "partial": false,
    "wti": 83.22150000000002,
    "pump": 3.37475,
    "gas_cpi_mom": null,
@@ -1366,7 +1366,7 @@
   {
    "label": "Jan 2027",
    "realized": false,
-   "partial": false,
+   "partial": true,
    "wti": null,
    "pump": null,
    "gas_cpi_mom": null,
@@ -1452,16 +1452,16 @@
   },
   "mortgage_30y": {
    "latest_month": "2026-12",
-   "level_pct": 7.2,
-   "chg_4q_pp": 1.0138333333333334,
+   "level_pct": 7.209999999999999,
+   "chg_4q_pp": 1.0171666666666672,
    "pctl_10y": 0.8461538461538461,
    "falling": false,
    "rising": true
   },
   "fed_funds": {
    "latest_month": "2026-12",
-   "level_pct": 4.062413793103448,
-   "chg_4q_pp": 0.04590137189469701,
+   "level_pct": 4.0649999999999995,
+   "chg_4q_pp": 0.046763440860213557,
    "pctl_10y": 0.48717948717948717
   },
   "sentiment": {
@@ -1483,10 +1483,10 @@
   }
  },
  "rate": {
-  "level": 4.062413793103448,
+  "level": 4.0649999999999995,
   "month": "2026-12",
-  "chg_8q": -0.7069158324063785,
-  "chg_4q": 0.04590137189469701,
+  "chg_8q": -0.7060537634408619,
+  "chg_4q": 0.046763440860213557,
   "beta": -0.09572667904470235,
   "beta_ann_per_pp": -0.3823572511502782,
   "fit": {

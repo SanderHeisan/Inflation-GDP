@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-31T13:49:34+00:00",
- "asof": "2026-12-31",
+ "generated_utc": "2027-01-01T13:49:03+00:00",
+ "asof": "2027-01-01",
  "cpi_through": "Nov 2026",
  "gdp_through": "Q3 2026",
  "regimes": {
@@ -224,7 +224,12 @@
    "cpi_dir": "up",
    "cpi_conviction": "toss-up",
    "cpi_hit": 0.667,
-   "hedgeye_regime": 2
+   "hedgeye_regime": 2,
+   "called_regime": 2,
+   "called_asof": "2026-12-31",
+   "called_too_close": true,
+   "called_growth_yoy": 2.627517920446998,
+   "called_cpi_yoy": 3.4042698304787233
   },
   {
    "month": "2027-02",
@@ -500,7 +505,7 @@
  "source": "https://github.com/SanderHeisan/Inflation-GDP",
  "hit_rates": {
   "n_asof": 114,
-  "span": "January 2017 to December 2026",
+  "span": "January 2017 to January 2027",
   "regime_by_horizon": {
    "0": 0.64,
    "1": 0.378,
@@ -582,7 +587,7 @@
   {
    "key": "consumer",
    "title": "The consumer",
-   "text": "Consumer spending is about two thirds of GDP. Right now consumer spending is +2.5% on a year ago (normal against the last ten years); consumer confidence is 52 (very low against the last ten years); household wealth is +8.7% on a year ago (normal against the last ten years); income after inflation is +1.7% (normal against the last ten years); the saving rate is 4.2% of income (low against the last ten years); the 30-year mortgage rate is 7.20%."
+   "text": "Consumer spending is about two thirds of GDP. Right now consumer spending is +2.5% on a year ago (normal against the last ten years); consumer confidence is 52 (very low against the last ten years); household wealth is +8.7% on a year ago (normal against the last ten years); income after inflation is +1.7% (normal against the last ten years); the saving rate is 4.2% of income (low against the last ten years); the 30-year mortgage rate is 7.21%."
   }
  ],
  "drivers": [
@@ -685,14 +690,14 @@
   {
    "key": "mortgage",
    "label": "30-year mortgage rate",
-   "value": "7.20%",
-   "change": "+1.01 points over a year",
+   "value": "7.21%",
+   "change": "+1.02 points over a year",
    "level": "high against the last ten years",
    "note": "Falling mortgage rates have been a strong lead on faster growth (75% to 79%); rising ones a weak lead on slower growth."
   }
  ],
  "sectors": {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "funds": {
    "SPY": "S&P 500",
    "XLE": "Energy",
@@ -2053,14 +2058,14 @@
    "regimes": {
     "1": {
      "n": 36,
-     "spy_mean": 1.73,
+     "spy_mean": 1.7,
      "spy_hit": 0.67,
      "best": [
       {
        "fund": "XLK",
        "name": "Technology",
-       "mean": 2.95,
-       "excess": 1.22,
+       "mean": 2.91,
+       "excess": 1.21,
        "hit": 0.69,
        "n": 36,
        "beat": 0.64,
@@ -2068,25 +2073,25 @@
        "beat_d": 36
       },
       {
+       "fund": "XLE",
+       "name": "Energy",
+       "mean": 2.15,
+       "excess": 0.45,
+       "hit": 0.5,
+       "n": 36,
+       "beat": 0.44,
+       "beat_n": 16,
+       "beat_d": 36
+      },
+      {
        "fund": "XLY",
        "name": "Consumer discretionary",
-       "mean": 2.16,
+       "mean": 2.14,
        "excess": 0.43,
        "hit": 0.69,
        "n": 36,
        "beat": 0.56,
        "beat_n": 20,
-       "beat_d": 36
-      },
-      {
-       "fund": "XLE",
-       "name": "Energy",
-       "mean": 2.15,
-       "excess": 0.42,
-       "hit": 0.5,
-       "n": 36,
-       "beat": 0.44,
-       "beat_n": 16,
        "beat_d": 36
       }
      ],
@@ -2094,8 +2099,8 @@
       {
        "fund": "TLT",
        "name": "Long Treasuries (20+ years)",
-       "mean": -0.21,
-       "excess": -1.94,
+       "mean": -0.25,
+       "excess": -1.96,
        "hit": 0.47,
        "n": 36,
        "beat": 0.25,
@@ -2105,8 +2110,8 @@
       {
        "fund": "IEF",
        "name": "Treasuries (7 to 10 years)",
-       "mean": 0.06,
-       "excess": -1.66,
+       "mean": 0.04,
+       "excess": -1.67,
        "hit": 0.58,
        "n": 36,
        "beat": 0.28,
@@ -2116,7 +2121,7 @@
       {
        "fund": "XLU",
        "name": "Utilities",
-       "mean": 0.2,
+       "mean": 0.17,
        "excess": -1.53,
        "hit": 0.58,
        "n": 36,
@@ -2356,11 +2361,11 @@
     {
      "fund": "SPY",
      "name": "S&P 500",
-     "all": 1.22,
+     "all": 1.21,
      "all_n": 120,
      "all_beat_n": null,
      "all_beat_d": null,
-     "r1": 1.73,
+     "r1": 1.7,
      "r1_n": 36,
      "r1_beat_n": null,
      "r1_beat_d": null,
@@ -2408,7 +2413,7 @@
      "all_n": 120,
      "all_beat_n": 61,
      "all_beat_d": 120,
-     "r1": 0.85,
+     "r1": 0.82,
      "r1_n": 36,
      "r1_beat_n": 16,
      "r1_beat_d": 36,
@@ -2428,11 +2433,11 @@
     {
      "fund": "XLK",
      "name": "Technology",
-     "all": 1.89,
+     "all": 1.88,
      "all_n": 120,
      "all_beat_n": 65,
      "all_beat_d": 120,
-     "r1": 2.95,
+     "r1": 2.91,
      "r1_n": 36,
      "r1_beat_n": 23,
      "r1_beat_d": 36,
@@ -2456,7 +2461,7 @@
      "all_n": 120,
      "all_beat_n": 53,
      "all_beat_d": 120,
-     "r1": 1.52,
+     "r1": 1.51,
      "r1_n": 36,
      "r1_beat_n": 16,
      "r1_beat_d": 36,
@@ -2476,11 +2481,11 @@
     {
      "fund": "XLI",
      "name": "Industrials",
-     "all": 1.12,
+     "all": 1.11,
      "all_n": 120,
      "all_beat_n": 58,
      "all_beat_d": 120,
-     "r1": 1.58,
+     "r1": 1.54,
      "r1_n": 36,
      "r1_beat_n": 17,
      "r1_beat_d": 36,
@@ -2504,7 +2509,7 @@
      "all_n": 120,
      "all_beat_n": 50,
      "all_beat_d": 120,
-     "r1": 0.21,
+     "r1": 0.2,
      "r1_n": 36,
      "r1_beat_n": 9,
      "r1_beat_d": 36,
@@ -2528,7 +2533,7 @@
      "all_n": 120,
      "all_beat_n": 55,
      "all_beat_d": 120,
-     "r1": 2.16,
+     "r1": 2.14,
      "r1_n": 36,
      "r1_beat_n": 20,
      "r1_beat_d": 36,
@@ -2548,11 +2553,11 @@
     {
      "fund": "XLU",
      "name": "Utilities",
-     "all": 0.84,
+     "all": 0.83,
      "all_n": 120,
      "all_beat_n": 57,
      "all_beat_d": 120,
-     "r1": 0.2,
+     "r1": 0.17,
      "r1_n": 36,
      "r1_beat_n": 13,
      "r1_beat_d": 36,
@@ -2576,7 +2581,7 @@
      "all_n": 120,
      "all_beat_n": 53,
      "all_beat_d": 120,
-     "r1": 1.18,
+     "r1": 1.17,
      "r1_n": 36,
      "r1_beat_n": 17,
      "r1_beat_d": 36,
@@ -2596,11 +2601,11 @@
     {
      "fund": "XLRE",
      "name": "Real estate",
-     "all": 0.71,
+     "all": 0.7,
      "all_n": 120,
      "all_beat_n": 47,
      "all_beat_d": 120,
-     "r1": 0.57,
+     "r1": 0.53,
      "r1_n": 36,
      "r1_beat_n": 11,
      "r1_beat_d": 36,
@@ -2624,7 +2629,7 @@
      "all_n": 102,
      "all_beat_n": 54,
      "all_beat_d": 102,
-     "r1": 1.36,
+     "r1": 1.34,
      "r1_n": 32,
      "r1_beat_n": 15,
      "r1_beat_d": 32,
@@ -2644,11 +2649,11 @@
     {
      "fund": "TLT",
      "name": "Long Treasuries (20+ years)",
-     "all": -0.02,
+     "all": -0.04,
      "all_n": 120,
      "all_beat_n": 41,
      "all_beat_d": 120,
-     "r1": -0.21,
+     "r1": -0.25,
      "r1_n": 36,
      "r1_beat_n": 9,
      "r1_beat_d": 36,
@@ -2668,11 +2673,11 @@
     {
      "fund": "IEF",
      "name": "Treasuries (7 to 10 years)",
-     "all": 0.1,
+     "all": 0.09,
      "all_n": 120,
      "all_beat_n": 40,
      "all_beat_d": 120,
-     "r1": 0.06,
+     "r1": 0.04,
      "r1_n": 36,
      "r1_beat_n": 10,
      "r1_beat_d": 36,
@@ -2692,11 +2697,11 @@
     {
      "fund": "GLD",
      "name": "Gold",
-     "all": 1.0,
+     "all": 1.01,
      "all_n": 120,
      "all_beat_n": 55,
      "all_beat_d": 120,
-     "r1": 1.61,
+     "r1": 1.65,
      "r1_n": 36,
      "r1_beat_n": 16,
      "r1_beat_d": 36,
